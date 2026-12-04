@@ -1,8 +1,22 @@
-Öncelikle baştan belirteyim data center idle oyunu istiyorum.
-Detayları:
+Unity ve Google Ads'e ait reklam hizmetlerine bağlı çalışabilecek, bunun dışında online bir aktivite içermeyecek bir idle oyunu yapmak istiyorum. Oyun ile ilgili ayrıntılar şu şekilde:
 
-Para birimi: Dolar
-Paranın sembolü: $
+UI ve Kullanıcı Arayüzü:
 
-Başlangıc olarak bir gpu ile başlayalım, gpunun adı: NTIA GVisual 256 olsun.
-NTIA GVisual 256 bize 5 saniyede 10$ üretsin.
+LowPoly bir tasarım ve modellemelere sahip olacak olan oyun 3 farklı temel kısımdan oluşacak:
+
+Değerlerin yer aldığı sağ kenarda yer alacak olan panel. Bu panel kullanılarak Idle Değişkenleri kısmında belirtilmiş değişkenler reklam izlenerek arttırılabilecek veya azaltılabilecek. bu nedenle herhangi bir değişken üstüne tıklandığında yine lowpoly tasarımın 2d simple versiyonunda bir menü bizi karşılayacak ve reklamlı seçenekleri sunacak. Paralı bir seçenek yer almayacak.
+
+Data Center modelinin yer aldığı kısım. Data Center bir göl yanında yer alacak ve etrafta ağaçlar yer alacak. data centerın içini görmek için üzerine tıklandığında data centera zoomlanacak ve centerın üst kısmı kaybolarak içerideki serverlar görünür hale gelecek. her bir gpu, cpu ve ramin belirlenmiş bir renk
+
+
+
+
+Idle Değişkenleri:
+- Para
+Para "$" sembolü olarak sağ kenarda yer alacak. Para miktarını arttırmak ise oyuncunun ana hedeflerinden biri olacak.
+
+- Yerel Huzursuzluk
+Oyunun geri çeken özelliği olacak. Oyuncu kendi parası ile data centerını geliştirirken huzursuzluk her bir sistem özelliğine ait huzursuzluk katsayısı ile artacak. Huzurluk katsayıları tamamen satın alınabilir eşyalar bölümünde yer alacak olan işlemci, ekran kartı ve RAM gibi bölümlerde belirtilecek. Ayrıca oyuncunun yapacağı "soğutma yöntemi seçme" yöntemi gibi yöntemler,
+
+
+lowpoly
