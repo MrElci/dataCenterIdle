@@ -1,4 +1,4 @@
-Unity ve Google Ads'e ait reklam hizmetlerine bağlı çalışabilecek, bunun dışında online bir aktivite içermeyecek bir idle oyunu yapmak istiyorum. Oyun ile ilgili ayrıntılar şu şekilde:
+Unity ve Google Ads'e ait reklam hizmetlerine bağlı çalışabilecek, bunun dışında online bir aktivite içermeyecek bir idle mobil oyunu yapmak istiyorum. Oyun ile ilgili ayrıntılar şu şekilde:
 
 UI ve Kullanıcı Arayüzü:
 
@@ -6,9 +6,9 @@ LowPoly bir tasarım ve modellemelere sahip olacak olan oyun 3 farklı temel kı
 
 Değerlerin yer aldığı sağ kenarda yer alacak olan panel. Bu panel kullanılarak Idle Değişkenleri kısmında belirtilmiş değişkenler reklam izlenerek arttırılabilecek veya azaltılabilecek. bu nedenle herhangi bir değişken üstüne tıklandığında yine lowpoly tasarımın 2d simple versiyonunda bir menü bizi karşılayacak ve reklamlı seçenekleri sunacak. Paralı bir seçenek yer almayacak.
 
-Data Center modelinin yer aldığı kısım. Data Center bir göl yanında yer alacak ve etrafta ağaçlar yer alacak. data centerın içini görmek için üzerine tıklandığında data centera zoomlanacak ve centerın üst kısmı kaybolarak içerideki serverlar görünür hale gelecek. her bir gpu, cpu ve ramin belirlenmiş bir renk
+Data Center modelinin yer aldığı kısım. Data Center bir göl yanında yer alacak ve etrafta ağaçlar yer alacak. data centerın içini görmek için üzerine tıklandığında data centera zoomlanacak ve centerın üst kısmı kaybolarak içerideki serverlar görünür hale gelecek. Centerın iç görünümü ile ilgili detaylı bilgi aşağıda olsada çoğunlukla yukarı perspektiften bakılan bir bina içi olacak. içeride rastgele dolaşan low poly insanlar yer alacak.
 
-
+Alt yönetim paneli. Eğer data centera tıklanmışsa Market menüsünü açan market butonu alt ortada büyük, çalışan sembollü buton sağında bitişik şekilde küçük, bina moduna geçen ağaç sembolü küçük solunda yer alacak. Dışarıdan bakış modundaykense, çevre ile ilgili kararları ve bina satın alımınıda içeren menüyü açan bina sembollü buton ortada, propaganda ve politikacı satın alımını içeren menü butonu sağda ve istatistikleri gösteren butonda solda yer alacak.
 
 
 Idle Değişkenleri:
@@ -16,7 +16,32 @@ Idle Değişkenleri:
 Para "$" sembolü olarak sağ kenarda yer alacak. Para miktarını arttırmak ise oyuncunun ana hedeflerinden biri olacak.
 
 - Yerel Huzursuzluk
-Oyunun geri çeken özelliği olacak. Oyuncu kendi parası ile data centerını geliştirirken huzursuzluk her bir sistem özelliğine ait huzursuzluk katsayısı ile artacak. Huzurluk katsayıları tamamen satın alınabilir eşyalar bölümünde yer alacak olan işlemci, ekran kartı ve RAM gibi bölümlerde belirtilecek. Ayrıca oyuncunun yapacağı "soğutma yöntemi seçme" yöntemi gibi yöntemler,
+Oyunun geri çeken özelliği olacak. Oyuncu kendi parası ile data centerını geliştirirken huzursuzluk her bir sistem özelliğine ait huzursuzluk katsayısı ile artacak. Huzurluk katsayıları tamamen satın alınabilir eşyalar bölümünde yer alacak olan işlemci, ekran kartı ve RAM gibi bölümlerde belirtilecek. Ayrıca oyuncunun inşa ettiği binalarda huzursuzluğa etki eder. Grid alanının tamamının kullanılması ormanların yok olması nedeniyle grid başına huzursuzluk edinimini katlar. Huzursuzluk propaganda menüsünden politikacı satın alımı ile azaltılabilir. Huzursuzluk belirli bir seviyeyi geçtiğinde kullanıcı huzursuzluk değerine göre molotof yeme ihtimali kazanır. Ayrıca belli bir huzursuzluk değeride dava yenmesine sebep olabilir. kullanıcı hukuki güç satın alarak (propaganda menüsü) bu süreci engelleyebilir. Detaylı bilgi için Oyun Mekanikleri - Propaganda
+
+- Enerji tüketimi
+Serverlar ve server içinde bulunan componentlar, enerji tüketimini katsayılar olarak değiştirir ve buda paraya eksi değer olarak yansır. Eğer centerın kendisine ait enerji odası varsa, bu enerji odasından öncelik olarak enerji alır, eğer yoksa default olarak tüketim halk üstünden yapılır buda huzursuzluğu tüketim değerine göre etkiler.
+
+- Su tüketimi
+Göl ve yer altı sularından çekilen su miktarıdır. Bu miktar soğutma odası inşası ile azaltılabilir. Su tüketimi huzursuzluk değerini etkiler ve sağ panelde gözükür.
+
+- Personel Sayısı
 
 
-lowpoly
+Objeler:
+
+GPU-CPU-ANAKART-SOĞUTMA
+-eklenecek-
+
+Center Binaları:
+Data centerın yanına eklenerek farklı boostlar ve nerfler ekleyen binalardır. Bina inşa etme menüsünden bina inşa edilmek istendiğinde, toplamda 16 gridden oluşan ormanlık kısım açılacak. başlangıçta bir bina bulunan bu gride oyuncu sürükleyip bırakarak daha çok bina ekleyebilecek. Bu binalar şu şekildedir:
+Server Odası:
+Her oyuncu bir server odası ile başlar. Her bir oda 10 adet server bulundurur. Bina menüsünden alınabilen/geliştirilebilen bu server odalarının 10 leveli bulunuyor. her oda leveli kendi zemin ve duvar patternına sahip ve level arttırıldıkça bulundurulabilen server sayısıda 10 artıyor. serverlar market menüsünden alınabiliyorlar. Server odalarını geliştirmek oldukça pahalı.
+Enerji Odaları:
+Menüde enerji bölümü şeklinde yer alan enerji odaları, rüzgar ve güneş enerjisi gibi temiz, atık yakımı gibi çevreye zarar verebilen ve füzyon enerjisi gibi ileri düzey enerji üretim şekillerini bir bina boyutunda içerir. (nükleer enerjinin gridde tuttuğu alan 2*2dir. Füzyon enerjisi ise 3*3 alan tutar.). Enerji üretim binaları, centera ait elektirik giderini azaltır, sıfırlar veya arttırır. arttığı durumda kullanıcı fazla enerjiyi depolamak için Batarya binaları inşa ederek bu enerjiyi satabilir.
+Toplantı odaları:
+Toplantı odaları çeşit çeşit seviyelerde gösteriş level'ine sahip odalardır. Bu odalar gösteriş katsayılarına göre politikacı ve yargı gücü satın alımı için gereken fiyatı düşürür.
+Aktivite odaları:
+Aktivite odaları, Personel satın alımı için gerekli fiyatı düşürür. Spor, kahve, sinema, havuz gibi binalar içerir. Havuz gibi dışarıda yer alan odalar huzursuzluk değerini ufakça arttırır.
+Soğutma odaları:
+Su
+
