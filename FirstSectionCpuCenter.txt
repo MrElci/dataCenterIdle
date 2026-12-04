@@ -1,0 +1,17 @@
+Yeni CPU Fiyatı = Temel Fiyat x 1.25^Sahip Olunan Adet
+
+Bölgenin açılması için ödenmesi gereken Fiyat: 15000$
+
+1- Intle Celestion 533 Başlangıç Fiyatı: $2,500 Her Adet Başına GPU Boost: +%15 | Seviye 2 Soğutucu Gereklidir
+2- Intle Celestion 566 Başlangıç Fiyatı: $4,500 Her Adet Başına GPU Boost: +%20 | Seviye 2 Soğutucu Gereklidir
+3- Intle Celestion 600 Başlangıç Fiyatı: $8,000 Her Adet Başına GPU Boost: +%25 | Seviye 2 Soğutucu Gereklidir 
+4- Intle Celestion 633 Başlangıç Fiyatı: $14,000 Her Adet Başına GPU Boost: +%30 | Seviye 3 Soğutucu Gereklidir
+5- Intle Celestion 666 Başlangıç Fiyatı: $24,000 Her Adet Başına GPU Boost: +%35 | Seviye 3 Soğutucu Gereklidir
+
+---------------------------------------CPU Tech Gereklidir---------------------------------------
+
+6- Intle Pelentium 850 Başlangıç Fiyatı: $450,000 Her Adet Başına GPU Boost: +%45 | Seviye 6 Soğutucu Gereklidir
+7- Intle Pelentium 866 Başlangıç Fiyatı: $850,000 Her Adet Başına GPU Boost: +%55 | Seviye 6 Soğutucu Gereklidir
+8- Intle Pelentium 900 Başlangıç Fiyatı: $1,600,000 Her Adet Başına GPU Boost: +%65 | Seviye 6 Soğutucu Gereklidir
+9- Intle Pelentium 933 Başlangıç Fiyatı: $3,000,000 Her Adet Başına GPU Boost: +%80 | Seviye 7 Soğutucu Gereklidir
+10- Intle Pelentium 1000 Başlangıç Fiyatı: $5,600,000 Her Adet Başına GPU Boost: +%100 | Seviye 7 Soğutucu Gereklidir

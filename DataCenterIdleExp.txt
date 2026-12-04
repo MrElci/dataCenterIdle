@@ -1,8 +1,0 @@
-Öncelikle baştan belirteyim data center idle oyunu istiyorum.
-Detayları:
-
-Para birimi: Dolar
-Paranın sembolü: $
-
-Başlangıc olarak bir gpu ile başlayalım, gpunun adı: NTIA GVisual 256 olsun.
-NTIA GVisual 256 bize 5 saniyede 10$ üretsin.

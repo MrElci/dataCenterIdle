@@ -1,0 +1,43 @@
+Para birimi: Dolar
+Paranın sembolü: $
+Oyuna 10$ para ile başlanır.
+Kartların yeni fiyat formülü: Yeni fiyat = Temel Fiyat x 1.35^sahip olunan adet.
+
+Gpular:
+
+1- NTIA GVisual 256 Başlangıç fiyatı: $10 5 Saniyede üretim: $10 
+2- NTIA GVisual 280 Başlangıç fiyatı: $22 5 Saniyede üretim: $16  
+3- NTIA GVisual 316 Başlangıç fiyatı: $45 5 Saniyede üretim: $23 | Seviye 1 Soğutucu Gereklidir
+4- NTIA GVisual 340 Başlangıç fiyatı: $85 5 Saniyede üretim: $34 | Seviye 1 Soğutucu Gereklidir
+5- NTIA GVisual 386 Başlangıç fiyatı: $160 5 Saniyede üretim: $50 | Seviye 1 Soğutucu Gereklidir
+6- NTIA GVisual 410 Başlangıç fiyatı: $300 5 Saniyede üretim: $72 | Seviye 2 Soğutucu Gereklidir
+7- NTIA GVisual 456 Başlangıç fiyatı: $560 5 Saniyede üretim: $100 | Seviye 2 Soğutucu Gereklidir
+8- NTIA GVisual 512 Başlangıç fiyatı: $1,050 5 Saniyede üretim: $140 | Seviye 2 Soğutucu Gereklidir
+9- NTIA GVisual 556 Başlangıç fiyatı: $1,950 5 Saniyede üretim: $195 | Seviye 2 Soğutucu Gereklidir
+10- NTIA GVisual 600 Başlangıç fiyatı: $3,600 5 Saniyede üretim: $270 | Seviye 2 Soğutucu Gereklidir
+
+--------------------------------------------GPU Tech Gereklidir--------------------------------------------
+
+11- NTIA GTer 780 Başlangıç fiyatı: $28,000 5 Saniyede üretim: $850 | Seviye 3 Soğutucu Gereklidir
+12- NTIA GTer 880 Başlangıç fiyatı: $34,500 5 Saniyede üretim: $985 | Seviye 3 Soğutucu Gereklidir
+13- NTIA GTer 980 Başlangıç fiyatı: $42,500 5 Saniyede üretim: $1,140 | Seviye 3 Soğutucu Gereklidir
+14- NTIA GTer 1080 Başlangıç fiyatı: $52,000 5 Saniyede üretim: $1,320 | Seviye 3 Soğutucu Gereklidir
+15- NTIA GTer 1080T Başlangıç fiyatı: $64,000 5 Saniyede üretim: $1,530 | Seviye 4 Soğutucu Gereklidir
+16- NTIA RTer 2060 Başlangıç fiyatı: $78,500 5 Saniyede üretim: $1,775 | Seviye 4 Soğutucu Gereklidir
+17- NTIA RTer 2070 Başlangıç fiyatı: $96,000 5 Saniyede üretim: $2,055 | Seviye 4 Soğutucu Gereklidir 
+18- NTIA RTer 2080 Başlangıç fiyatı: $118,000 5 Saniyede üretim: $2,380 | Seviye 4 Soğutucu Gereklidir
+19- NTIA RTer 2090 Başlangıç fiyatı: $145,000 5 Saniyede üretim: $2,750 | Seviye 5 Soğutucu Gereklidir
+20- NTIA RTer 2090T Başlangıç fiyatı:$178,000 5 Saniyede üretim: $3,130 | Seviye 5 Soğutucu Gereklidir
+
+--------------------------------------------GPU Tech 2 Gereklidir--------------------------------------------
+
+21- NTIA GTer 3050 Başlangıç fiyatı: $4,500,000 5 Saniyede üretim: $8,200 | Seviye 6 Soğutucu Gereklidir
+22- NTIA GTer 3050T Başlangıç fiyatı: $6,200,000 5 Saniyede üretim: $10,200 | Seviye 6 Soğutucu Gereklidir
+23- NTIA GTer 3060 Başlangıç fiyatı: $8,500,000 5 Saniyede üretim: $12,700 | Seviye 6 Soğutucu Gereklidir
+24- NTIA GTer 3060T Başlangıç fiyatı: $11,500,000 5 Saniyede üretim: $15,800 | Seviye 6 Soğutucu Gereklidir
+25- NTIA GTer 3070 Başlangıç fiyatı: $15,500,000 5 Saniyede üretim: $19,800 | Seviye 6 Soğutucu Gereklidir
+26- NTIA RTer 3070T Başlangıç fiyatı: $21,000,000 5 Saniyede üretim: $24,800 | Seviye 7 Soğutucu Gereklidir
+27- NTIA RTer 3080 Başlangıç fiyatı: $28,500,000 5 Saniyede üretim: $31,000 | Seviye 7 Soğutucu Gereklidir 
+28- NTIA RTer 3080T Başlangıç fiyatı: $38,500,000 5 Saniyede üretim: $38,800 | Seviye 7 Soğutucu Gereklidir
+29- NTIA RTer 3090 Başlangıç fiyatı: $52,000,000 5 Saniyede üretim: $48,500 | Seviye 7 Soğutucu Gereklidir
+30- NTIA RTer 3090T Başlangıç fiyatı:$70,000,000 5 Saniyede üretim: $60,000 | Seviye 7 Soğutucu Gereklidir

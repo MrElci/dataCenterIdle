@@ -1,0 +1,10 @@
+Storage System:
+
+Depolama sistemi için bloklar bulunur. Her bir blok 10 yer tutar.
+Build Centerdan yeni bloklar alınır. Storage Alındığında 1 blok eklenir.
+Bloklar ayrı ayrı çalışır.
+
+Inventory System:
+
+Satın aldığın her bir GPU ve CPU envanterine eklenir.
+Envanterinden Bloklara takacağın GPUları ve CPUları sen seçersin.

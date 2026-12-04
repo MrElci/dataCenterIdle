@@ -1,0 +1,19 @@
+Center Binaları:
+
+(Üst seviye soğutucu alındığında önceki soğutucunun 5 saniyelik gideri iptal olur, sadece aktif soğutucunun gideri kesilir)
+(Cooling her bir server başına bağlanır. Yani her bir server için ekstradan zarara sürükler)
+(Cooling bir servera atanmadan ondan para kesmeye başlamaz)
+Cooling(1/10): Kurulum Fiyatı: $150 5 Saniyede Sürekli Gider: -$18 / 5s
+Cooling(2/10): Kurulum Fiyatı: $1,800 5 Saniyede Sürekli Gider: -$120 / 5s
+Cooling(3/10): Kurulum Fiyatı: $45,000 5 Saniyede Sürekli Gider: -$2,400 / 5s
+Cooling(4/10): Kurulum Fiyatı: $160,000 5 Saniyede Sürekli Gider: -$6,800 / 5s
+Cooling(5/10): Kurulum Fiyatı: $420,000 5 Saniyede Sürekli Gider: -$14,500 / 5s
+Cooling (6/10): Kurulum Fiyatı: $1,800,000 5 Saniyede Sürekli Gider: -$38,000 / 5s
+Cooling (7/10): Kurulum Fiyatı: $5,500,000 5 Saniyede Sürekli Gider: -$55,000 / 5s
+
+GPU Tech(1/10): Fiyatı: $150K
+GPU Tech(2/10): Fiyatı: $18M
+
+CPU Tech(1/5): Fiyatı: $3.5M
+
+Storage(1/10): +10 Storage:  $2M
