@@ -21,11 +21,8 @@ Oyunun geri çeken özelliği olacak. Oyuncu kendi parası ile data centerını 
 - Enerji tüketimi
 Serverlar ve server içinde bulunan componentlar, enerji tüketimini katsayılar olarak değiştirir ve buda paraya eksi değer olarak yansır. Eğer centerın kendisine ait enerji odası varsa, bu enerji odasından öncelik olarak enerji alır, eğer yoksa default olarak tüketim halk üstünden yapılır buda huzursuzluğu tüketim değerine göre etkiler.
 
-- Su tüketimi
-Göl ve yer altı sularından çekilen su miktarıdır. Bu miktar soğutma odası inşası ile azaltılabilir. Su tüketimi huzursuzluk değerini etkiler ve sağ panelde gözükür.
-
 - Personel Sayısı
-
+Personel sayısı centerın içinde gösterilen insan sayısına eşittir. Server odasındaki her 2 server başına bir personel alınması gerekir. Personel isimleri gerçek isimlerin rastgele sıralanmasından oluşur. Her personel alımı
 
 Objeler:
 
@@ -39,9 +36,45 @@ Her oyuncu bir server odası ile başlar. Her bir oda 10 adet server bulundurur.
 Enerji Odaları:
 Menüde enerji bölümü şeklinde yer alan enerji odaları, rüzgar ve güneş enerjisi gibi temiz, atık yakımı gibi çevreye zarar verebilen ve füzyon enerjisi gibi ileri düzey enerji üretim şekillerini bir bina boyutunda içerir. (nükleer enerjinin gridde tuttuğu alan 2*2dir. Füzyon enerjisi ise 3*3 alan tutar.). Enerji üretim binaları, centera ait elektirik giderini azaltır, sıfırlar veya arttırır. arttığı durumda kullanıcı fazla enerjiyi depolamak için Batarya binaları inşa ederek bu enerjiyi satabilir.
 Toplantı odaları:
-Toplantı odaları çeşit çeşit seviyelerde gösteriş level'ine sahip odalardır. Bu odalar gösteriş katsayılarına göre politikacı ve yargı gücü satın alımı için gereken fiyatı düşürür.
+Toplantı odaları çeşit çeşit seviyelerde gösteriş level'ine sahip odalardır. Bu odalar gösteriş katsayılarına göre politikacı ve yargı gücü satın alımı için gereken fiyatı düşürür. Ayrıca egzotik karakterlerin centera anlaşma için uğramasını sağlar.
 Aktivite odaları:
 Aktivite odaları, Personel satın alımı için gerekli fiyatı düşürür. Spor, kahve, sinema, havuz gibi binalar içerir. Havuz gibi dışarıda yer alan odalar huzursuzluk değerini ufakça arttırır.
 Soğutma odaları:
-Su
+Verimi arttıran odalardırlar. Soğutma odaları, fanlı ve level arttıkça boru sıklığı artan odalardırlar. 1 Grid kaplarlar ancak 5. levelden itibaren 2*1lik alan kaplamaya başlarlar. Ayrıca yerel soğutma tüpleri isimli odalarda 2*2 alan kaplarlar.
 
+MEKANİKLER VE ETKİNLİKLER:
+
+Propaganda mekaniği:
+Propaganda menüsünden rastgele isimli politikacıların satın alınmasının sağlandığı mekaniktir. Politikacılar 4 farklı levele ayrılır. Belediye Başkanları, Kongre Üyeleri, Eyalet Valileri ve Senatörler. Egzotik karakterler arasında Ponald Drump isimli domuz kafalı başkanda siyasetçi olarak bulunur. Ancak temelde 20 farklı isim ve 20 farklı soyadının rastgele dağılmasından ortaya çıkan politikacılar, seviyesine göre fiyatlandırmaya sahip. 1. seviye politikacılar (kullanıcı interfacede Belediye başkanları) Huzursuzluk kazanımını azaltma etkisine sahip olurlar ve toplam gelirden belli miktarda para harcarlar. 2. seviye politikacılar şu üç boosttan birine sahip olur:
+Huzursuzluk kazanımını azaltma
+Enerji Tüketimini azaltma
+Antlaşma şansı arttırma
+sahip oldukları etki birinci seviyeden biraz daha yüksek bir orandadır.
+3. seviye politikacılar (eyalet valileri) bu üç boosttan ikisini içerirler ancak birisini nerflerler. Örneğin Vali Jack William %1.5 huzursuzluk kazanımını azaltma, %1.5 enerji tüketimi artışı %1.5 antlaşma şansı arttırma. (Değerler tamamen rastgeledir ve gerçeği yansıtmaz.). Son seviye politikacılar ise birbirinden farklı değerlerde bu üç etkeni boostlarlar, ancak yüksek miktarda kazanılan paraya oransal harcama yaparlar.
+Siyasetçiler sekmesinin yanında yer alan ikinci sekmede yargı sekmesi bulunur. Burda avukat ve savcı olarak iki farklı kısım bulunur. - ve + butonları mevcut satın alınmış sayının yarattığı toplam dava kazanma şansı bu iki farklı kısma ait dik kartlarda bulunur. Solda yer alan avukat kartında diploma sembolü altında bunlar yer alırken (boost yeşil renk nerf kırmızı renk yazar), + ve - butonları ile her avukat ile artan bir fiyata avukat satın alınabilir. aynı durum daha pahalı olacak şekilde savcı içinde geçerlidir. Her politikacı bir kasadan (valve kasası benzeri) açılır.
+
+Anlaşma Mekaniği
+Toplantı odasının üstüne tıklanarak girilen egzotik karakterler menüsünden yapılır. Oyundaki çalışanlar kedi olarak, avukat ve politikacılar domuz olarak gösterilir. Low polly cute bir domuz olarak. Ancak egzotik karakterler gerçek hayattan alınmış önemli kişilerin karakteristik özelliklerine göre resmedilmiş halleri olacak. Antlaşma yapmak için antlaşma menüsüne düşen rastgele 50 egzotik karakterden birisinin mesajının düşmesi gerekiyor. Her bir kişi ile anlaşma için ayrı bir diyalog içeren 2 seçenek seçebildiğimiz bir telefon bölümü yer alacak. toplamda 4 kere cevap verdikten sonra para karşılığı belli boostlar satın oyuncu tarafından satın alınabilecek. CEOlar istenirse daha çok diyalog ve görev tamamlama ile ana mekana eklenebilecek. Bir ceo mekana eklendiğinde, ceonun türüne göre belli ram vb özellikler sağlayacaklar. bazı ceolar grid eklemesi bile yapabilecek.
+
+Molotof Mekaniği
+Belirli bir huzursuzluk seviyesi aşıldığında, ne kadar aşıldığına bağlı olarak centera molotof atılabilir. Molotof atıldığında bunun oyundan çıkarak engellemesinin engellenmesinin için molotof atılması kesinleştiği an arkaplanda oyunun oyuncu ile alakalı kayıt dosyasına kaydedilir. molotof daha atılmamışsa 1 atıldıysa ve sonuçlar daha oluşmamışsa 2 ve sonuçları ortaya çıkmış ve daha uygulanmamışsa 3 değeri alır. Bu değerler kayıt noktasında olmamalıdır bu nedenle eğer oyuncu hile yaparak oyundan çıkıp molotofu engellemeye kalkışırsa molotof atılmasının olay büyüklüğü iki katına çıkar ve hasar artar.
+Molotoflar server sayısının %20si ile %5i arasında donanımı kullanılmaz hale getirirler. Molotof atıldıktan sonra huzursuzluk düşmez. Huzursuzluk oranı sadece daha hızlı artmaya başlar. Bu nedenle oyuncu acil kararlar almak zorunda kalır.
+ACİLİYET PANELİ:
+Molotof atıldıktan sonra kullanıcın önüne
+Toplu özür dileme (egzotik karakter ve kasa şansı olasılığını düşürür. işe yarama olasılığı ortalamadır. Başarısız olunursa huzursuzluk 2 kat daha hızlı artar)
+Siyasetçileri konuşturma (kasa şansını ve mevcut paradan belli bir miktar düşürür, işe yarama olasılığı düşüktür. Başarısız olunursa siyasetçiler envanterden çıkmaz ancak boostları kalıcı olarak düşer.)
+Asker Kiralama (mevcut personellerin belli bir kısmı huzursuzluk molotof düzeyindeyken eksilir ve molotof düzeyi bitene kadar huzursuzluk sabit kalır ancak molotof atılmaz. Başarı olasılığı ortalamadır. Başarısız olunursa personeller ölür, şirket direkt olarak dava yer ve huzursuzluk düşer.)
+Serverlarda Bot hesaplar çalıştırarak sahte kamuoyu ile destek kampanyası (elektirik tüketimi ve personel kullanır, başarı ihtimali düşük. başarılı olursa huzursuzluk oyun içi zamanda uzun bir süre boyunca molotof düzeyine birdaha çıkmaz ve birdahaki seçenek kullanımında başarı ihtimali yükselir. Başarısız olunursa seçenek 3 kriz anı daha kullanılamaz ve başarı ihtimalide sonraki kullanımda artar)
+gibi seçeneklerin bulunduğu aciliyet paneli gelir. Bu panel, molotof atılma olasılığı %0'ın üzerinde olduğu sürece (yani huzursuzluk molotof için gereken %'nin üstünde olduğu sürece) kullanıcı tarafından kullanılabilir. Her bir seçenek kendi başarı olasılığına ve kendi düzeyinde huzursuzluk indirme sayısına sahiptir ve farklı şeyler isterler.
+
+Dava Paneli:
+Çok yüksek huzursuzluk olduğunda center dava yiyebilir. Davalar genelde başarı şansları oldukça düşük etkinliklerdirler. Oyun içi zaman dava başladığı an durur. Dava yenildiğinde oyuncunun dava için avukat satın almasını sağlayan bir süre verilir ancak avukat ve savcı fiyatı %1000 artar. Davanın başarı olasılığı Huzursuzluk oranı ve kullanıcının level-avukat dengesine göre değişir. Her level kendisine özel bir avukat sayısı ile hareket etmelidir. örneğin 10 level bir oyuncu 100 avukat tutmalıdır ve 100 avukatın davayı kazanma olasılığı %90dır. Ayrıca güçlü senatörlerin envanter bulunması dava kazanma olasılığını arttırır.
+
+
+
+# Yukarıdan ram düşmesi
+# Her server kutusu altına çubukla doluluk oranı
+# Oyun içi zaman
+# Server inşa ederken oyun içi zamana göre 5 dakika gerekiyor (reklamla geçilebilir)
+# Bina inşa etmekse oyun içinde 30 dakika ister. (6 reklam ediyor.)
+# Kasalarda çıkan her bir politikacı için bufflar ve nerflere göre nadir, legendary gibi taglar verilecek
